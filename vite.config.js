@@ -1,2 +1,7 @@
 import tailwind from '@tailwindcss/vite'
-export default { base: './', plugins: [tailwind()], esbuild: { jsx: 'automatic' } }
+
+export default {
+  base: '/os-labs-a/',
+  plugins: [tailwind()],
+  esbuild: { jsx: 'automatic' }
+}
